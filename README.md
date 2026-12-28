@@ -48,7 +48,7 @@ graph TB
     B --> B2[🤖 Gemini AI APIs]
     B --> B3[🎙️ OpenAI Whisper]
 
-    C --> C1[⚛️ ReactJS & React Native]
+    C --> C1[⚛️ React Native]
     C --> C2[🌐 JavaScript ES6+]
     C --> C3[🎨 HTML5 & CSS3]
 
@@ -57,8 +57,8 @@ graph TB
     D --> D3[📦 NoSQL Concepts]
 
     E --> E1[🐧 Linux / Ubuntu]
-    E --> E2[🐳 Docker & Compose]
-    E --> E3[⚡ Git, GitHub & Cursor]
+    E --> E2[🐳 Docker]
+    E --> E3[⚡ GitHub & Cursor]
 
     style A fill:#9333EA,color:#fff
     style B fill:#FF6B6B,color:#fff
